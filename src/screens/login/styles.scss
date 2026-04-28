@@ -1,0 +1,18 @@
+@use "../../theme/fonts.scss" as *;
+@use "../../theme/variables" as *;
+
+.forgot-password {
+  color: $white;
+  display: flex;
+  justify-content: end;
+  margin-top: 15px;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+.login-button {
+  margin: 0px;
+  margin-left: 50px;
+  margin-right: 50px;
+  margin-top: 20px;
+}

@@ -1,0 +1,87 @@
+@use "../../theme/fonts.scss" as *;
+@use "../../theme/variables" as *;
+
+.settings-title {
+  font-size: 24px;
+  font-family: "Gilroy-Bold";
+}
+
+.settings-banner {
+  background-color: white;
+  border: 1px solid rgba(230, 230, 230, 1);
+  border-radius: 5px;
+  padding: 20px;
+  margin-top: 20px;
+}
+
+.settings-banner-title {
+  font-family: "Gilroy-Bold";
+  font-size: 18px;
+}
+
+.email-container {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-top: 10px;
+}
+
+.edit-email {
+  color: rgba(0, 87, 255, 1);
+  cursor: pointer;
+}
+
+.settings-divider {
+  color: rgba(230, 230, 230, 1);
+}
+
+.settings-email-id {
+  color: rgba(136, 136, 136, 1);
+}
+
+.settings-notification-container {
+  border: 1px solid rgba(230, 230, 230, 1);
+  border-radius: 5px;
+  margin-top: 20px;
+  padding: 20px;
+}
+
+.settings-notification-summary {
+  font-family: "Gilroy-Bold";
+  font-size: 16px;
+}
+
+.settings-notification-description {
+  margin-top: 10px;
+  font-size: 13px;
+}
+
+.radio-label {
+  font-size: 10px;
+}
+
+.settings-want-to-delete {
+  font-weight: "Gilroy-Bold";
+  font-weight: 600;
+  font-size: 14px;
+}
+
+.settings-username {
+  font-weight: "Gilroy-Bold";
+  font-weight: 600;
+  color: rgba(0, 87, 255, 1);
+  margin-left: 5px;
+  font-size: 14px;
+}
+
+.settings-replication-count {
+  font-size: 14px;
+}
+
+.want-to-delete {
+  font-weight: "Gilroy-Bold";
+  font-weight: 600;
+  color: rgba(149, 8, 76, 1);
+  margin-top: 20px;
+  cursor: pointer;
+}

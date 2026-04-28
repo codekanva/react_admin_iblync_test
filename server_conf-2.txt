@@ -1,0 +1,56 @@
+98.85.150.57
+
+
+ssh -i iblync-test-dbs.pem ubuntu@98.85.150.57
+
+couchbase image and the service up and sample data loaded : 
+     Credentials : 
+           username   : Administrator 
+           password   : admin123
+           bucket     : test_bucket
+           scope      : test_scope
+           collection : test_collection
+
+     Commands : 
+         Execute bash : sudo docker exec -it db bash
+         Execute cbq  : cbq -u Administrator -p admin123
+
+mysql image and the service up and sample data loaded : 
+     Credentials :  
+        Root password  : admin123
+        username       : mysql_user 
+        password       : admin123
+        databse        : test_db
+        table          : test_table
+
+    Commands : 
+        Execute bash :
+          step 1 : docker exec -it mysql mysql -u mysql_user -p  
+          step 2 : use test_db;
+
+postgres image and the service up and sample data loaded : 
+     Credentials :  
+        Root password : admin123
+        username      : postgres_user 
+        password      : postgres_password
+        schema        : test_schema
+        database      : test_db
+        table          : test_table
+
+    Commands : 
+        Execute bash  : docker exec -it postgres psql -U postgres_user -d test_db  
+
+db2 image and the service up and sample data loaded : 
+     Credentials :  
+         username : db2inst1
+         password : admin123
+         database : test_db
+         table    : test_table
+        
+    Commands : 
+        Execute bash  :  
+                step 1 : sudo docker exec -it db2 bash
+                step 2 : su - db2inst1 -l
+                step 3 : db2 connect to test_db
+
+     Note : For db2 run queries use db2 "<query>"           

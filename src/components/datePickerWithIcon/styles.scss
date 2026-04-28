@@ -1,0 +1,115 @@
+@use "../../theme/fonts.scss" as *;
+@use "../../theme/variables" as *;
+
+.date-button {
+  display: flex;
+  width: 150px;
+  align-items: center;
+  justify-content: space-between;
+  padding: 5px 10px 5px 10px;
+  background-color: transparent;
+  border: 2px solid $primary-color;
+  border-radius: 5px;
+  height: 40px;
+}
+
+.date-text {
+  font-size: 16px;
+  font-family: "Gilroy-Bold";
+  color: $primary-color;
+}
+.date-image {
+  width: 20px;
+  height: 20px;
+}
+
+.popover-date-content {
+  width: 300px;
+  z-index: 999;
+  margin-top: 5px;
+}
+
+.popover-content-item {
+  display: flex;
+  align-items: center;
+  padding: 5px 10px 5px 10px !important;
+  width: 100%;
+  justify-content: space-between;
+}
+
+.popover-title {
+  text-transform: capitalize;
+  font-size: 14px;
+}
+
+.year-select {
+  height: 10px !important;
+}
+.dates-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+}
+
+.calendar-container {
+  width: 300px;
+  margin: auto;
+  text-align: center;
+}
+
+.week {
+  display: flex;
+}
+
+.day {
+  width: 40px;
+  height: 40px;
+  display: flex;
+  align-items: center;
+  text-align: center;
+  justify-content: center;
+  margin: 2px;
+  border-radius: 4px;
+  padding: 10px;
+  cursor: pointer;
+}
+
+.day.disabled {
+  color: #aaa;
+  opacity: 0.5;
+  cursor: pointer;
+}
+
+.start-date {
+  background-color: $primary-color;
+  color: white;
+}
+
+.end-date {
+  background-color: $primary-color;
+  color: white;
+}
+
+.in-range {
+  background-color: $primary-color;
+  color: white;
+}
+
+.left-arrow {
+  width: 20px;
+  height: 20px;
+  cursor: pointer;
+}
+
+.right-arrow {
+  width: 20px;
+  height: 20px;
+  cursor: pointer;
+}
+
+.date-month-year-container {
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+  margin-top: 10px;
+}

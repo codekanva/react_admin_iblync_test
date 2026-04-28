@@ -1,0 +1,34 @@
+@use "../../theme/fonts.scss" as *;
+@use "../../theme/variables" as *;
+
+.header-container {
+  width: 100vn;
+  height: 70px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0 40px 0 25px;
+  top: 0;
+  left: 0;
+  background-color: $white;
+  border-bottom-right-radius: 20px;
+  border-bottom-left-radius: 20px;
+  box-shadow: 0px 1px 3px rgba(0, 0, 0, 0.1);
+}
+
+.header-logo {
+  width: 160px;
+  height: 60px;
+  cursor: pointer;
+}
+
+.header-icons {
+  width: 40px;
+  height: 40px;
+  cursor: pointer;
+}
+
+.header-right-container {
+  gap: 15px;
+  display: flex;
+}

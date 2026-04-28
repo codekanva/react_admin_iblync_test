@@ -1,0 +1,19 @@
+@use "../../theme/fonts.scss" as *;
+@use "../../theme/variables" as *;
+
+.change-password-container {
+  margin-top: 15px;
+}
+
+.change-password-buttons {
+  display: flex;
+  justify-content: end !important;
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  gap: 15px;
+}
+
+.change-password-item-button {
+  width: 120px;
+}

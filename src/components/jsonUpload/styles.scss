@@ -1,0 +1,26 @@
+@use "../../theme/variables" as *;
+@use "../../theme/fonts.scss" as *;
+
+.json-container {
+  width: 100%;
+  border: 1px solid $input-border;
+  border-radius: 5px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 40px;
+}
+
+.error-field {
+  border-color: $red;
+}
+
+.disabled-field {
+  background-color: #f9f9f9;
+  color: #959595;
+  cursor: not-allowed;
+}
+
+.disabled-form-field {
+  cursor: not-allowed;
+}

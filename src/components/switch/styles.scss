@@ -1,0 +1,38 @@
+@use "../../theme/fonts.scss" as *;
+@use "../../theme/variables" as *;
+
+.toggle-switch {
+  width: 50px;
+  height: 26px;
+  border-radius: 15px;
+  display: flex;
+  align-items: center;
+  border-width: 0px;
+  padding: 3px;
+  cursor: pointer;
+  transition: background-color 0.3s ease-in-out;
+
+  .slider {
+    width: 20px;
+    height: 20px;
+    background-color: $white;
+    border-radius: 50%;
+    transition: transform 0.3s ease-in-out;
+  }
+
+  &.on {
+    background-color: $switch;
+
+    .slider {
+      transform: translateX(24px);
+    }
+  }
+
+  &.off {
+    background-color: #ccc;
+
+    .slider {
+      transform: translateX(0);
+    }
+  }
+}

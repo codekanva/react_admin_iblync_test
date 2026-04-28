@@ -1,0 +1,103 @@
+@use "../../theme/variables" as *;
+@use "../../theme/fonts.scss" as *;
+
+.modal {
+  width: 100vw;
+  .modal-dialog {
+    display: flex;
+    justify-content: center;
+  }
+
+  .modal-body {
+    padding: 0px !important;
+  }
+}
+
+.custom-modal .modal-dialog {
+  max-width: 800px;
+  width: 90%;
+}
+
+.modal-close-icon {
+  width: 24px;
+  height: 24px;
+  cursor: pointer;
+}
+
+.modal-header-container {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 20px 20px 0px 20px !important;
+  label {
+    font-size: 18px;
+    font-weight: 600;
+    color: $black;
+  }
+}
+
+.modal-children-container {
+  padding: 0px 20px 0px 20px !important;
+  font-size: 16px;
+  color: $black;
+}
+
+.custom-modal-children-container {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  padding-top: 25px;
+  padding-bottom: 25px;
+}
+
+.custom-modal-children-container-two {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding: 25px;
+}
+
+.modal-button-container {
+  display: flex;
+  align-items: center;
+  justify-content: end;
+  padding: 10px 20px 20px 0px;
+  gap: 10px;
+}
+
+.modal-yes-container {
+  background-color: $red;
+  padding: 5px 10px 5px 10px;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.modal-yes-primary-button {
+  background-color: $primary-color;
+}
+
+.modal-no-container {
+  background-color: $gray-6C757D;
+  padding: 5px 10px 5px 10px;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.modal-button-text {
+  color: $white;
+  cursor: pointer;
+}
+
+.full-screen-modal .modal-dialog {
+  max-width: 90%;
+  width: 90%;
+}
+
+.full-screen-modal-children-container {
+  height: calc(100vh - 100px);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}

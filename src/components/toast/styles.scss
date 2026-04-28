@@ -1,0 +1,42 @@
+@use "../../theme/variables" as *;
+@use "../../theme/fonts.scss" as *;
+
+@keyframes fadeInOut {
+  0% {
+    opacity: 0;
+  }
+  20% {
+    opacity: 1;
+  }
+  80% {
+    opacity: 1;
+  }
+  100% {
+    opacity: 0;
+  }
+}
+
+.container-toast {
+  width: auto;
+  position: absolute;
+  top: 10%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  animation: fadeInOut 4s ease-in-out;
+  padding: 10px 20px 10px 20px;
+  text-align: center;
+  border-radius: 5px;
+  z-index: 9999;
+}
+
+.success-toast {
+  border: 1.5px solid $green;
+  background-color: rgba(224, 240, 231, 1);
+  color: $green;
+}
+
+.error-toast {
+  border: 1.5px solid $red;
+  background-color: rgba(251, 55, 72, 0.1);
+  color: $red;
+}

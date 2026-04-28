@@ -1,0 +1,57 @@
+@use "../../theme/variables" as *;
+@use "../../theme/fonts.scss" as *;
+.input-field-container {
+  width: 320px;
+  height: 45px;
+  border: 1px solid $border-input;
+  border-radius: 5px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.input-left-icon {
+  width: 20px;
+  height: 20px;
+  margin-left: 10px;
+}
+.auth-input-field {
+  width: 100%;
+  background: transparent;
+  border: 0px;
+  color: $white;
+  font-family: "Gilroy";
+  font-size: 18px;
+  margin-left: 10px;
+}
+
+.auth-input-field:focus {
+  outline: none;
+}
+
+input::-webkit-input-placeholder,
+textarea::-webkit-input-placeholder {
+  color: $placeholder;
+}
+
+input:-moz-placeholder,
+textarea:-moz-placeholder {
+  color: $placeholder;
+}
+
+.error-field {
+  border-color: $red;
+}
+
+.eye-input-icon {
+  width: 20px;
+  height: 20px;
+  margin-right: 10px;
+}
+
+.input-first-container {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+}

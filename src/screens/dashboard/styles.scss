@@ -1,0 +1,81 @@
+@use "../../theme/fonts.scss" as *;
+@use "../../theme/variables" as *;
+
+.dashboard-container {
+  overflow-y: auto;
+}
+
+.dashboard-top-container {
+  width: 98%;
+  display: flex;
+  gap: 20px;
+  align-items: center;
+  justify-content: space-around;
+  margin-right: 40px;
+}
+
+.dashboard-title {
+  font-family: "Gilroy-Bold";
+  font-size: 24px;
+}
+
+.cart-container {
+  display: flex;
+  margin-top: 20px;
+  gap: 20px;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.chart-title {
+  font-weight: 600;
+  color: $black;
+  font-size: 18px;
+}
+
+.chart-description {
+  color: $black;
+  font-size: 12px;
+  margin-top: 10px;
+}
+
+.chart-text-container {
+  display: flex;
+  flex-direction: column;
+  padding: 20px 0px 0px 20px;
+}
+
+.load-more-container {
+  width: 100%;
+  align-items: center;
+  justify-content: center;
+  display: flex;
+  flex-direction: column;
+}
+
+.load-more {
+  padding: 10px 10px 10px 10px;
+  text-align: center;
+  cursor: pointer;
+  background-color: rgba(66, 4, 147, 0.1);
+  border-width: 2px;
+  border-color: rgb(66, 4, 147);
+  border-radius: 5px;
+  color: rgb(66, 4, 147);
+  font-weight: bold;
+}
+
+.no-data-container {
+  width: 100%;
+  align-items: center;
+  justify-content: center;
+  display: flex;
+  flex-direction: column;
+}
+
+.no-data {
+  padding: 10px 10px 10px 10px;
+  text-align: center;
+  color: rgb(66, 4, 147);
+  font-weight: bold;
+}

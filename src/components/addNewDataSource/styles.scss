@@ -1,0 +1,20 @@
+@use "../../theme/fonts.scss" as *;
+@use "../../theme/variables" as *;
+
+.add-datasource-container {
+  margin-top: 15px;
+  height: 100vh;
+}
+
+.datasource-buttons {
+  display: flex;
+  justify-content: end !important;
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  gap: 15px;
+}
+
+.datasource-item-button {
+  width: 120px;
+}

@@ -1,0 +1,33 @@
+@use "../../theme/variables" as *;
+@use "../../theme/fonts.scss" as *;
+.secondary-button {
+  background-color: "transparent";
+  border: 2px solid $primary-color;
+  border-radius: 5px;
+  text-align: center;
+  padding: 5px;
+  cursor: pointer;
+  margin-top: 20px;
+  height: 40px;
+  margin: auto;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  font-family: "Gilroy-Bold";
+}
+
+.secondary-button-text {
+  text-align: center;
+  color: $primary-color;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+.delete-button {
+  border: 2px solid $red;
+}
+
+.delete-button-text {
+  color: $red;
+}

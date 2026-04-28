@@ -1,0 +1,44 @@
+@use "../../theme/variables" as *;
+@use "../../theme/fonts.scss" as *;
+.radio-container {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.radio-label {
+  display: flex;
+  align-items: center;
+  cursor: pointer;
+  font-size: 18px;
+  color: #333;
+  font-weight: normal;
+  font-family: "Gilroy";
+}
+
+.radio-label.selected {
+  font-weight: bold;
+  color: $primary-color;
+}
+
+.radio-circle {
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  border: 2px solid #ccc;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-right: 8px;
+}
+
+.radio-circle.active {
+  border: 5px solid $primary-color;
+}
+
+.radio-dot {
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  background-color: $primary-color;
+}

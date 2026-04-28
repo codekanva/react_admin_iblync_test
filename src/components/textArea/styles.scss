@@ -1,0 +1,58 @@
+@use "../../theme/variables" as *;
+@use "../../theme/fonts.scss" as *;
+.textarea-field-container {
+  border: 1.5px solid $input-border;
+  border-radius: 5px;
+  width: 100%;
+  position: relative;
+}
+
+.textarea-left-icon {
+  width: 20px;
+  height: 20px;
+  margin-left: 10px;
+}
+.textarea-field {
+  width: 100%;
+  background: transparent;
+  border: 0px;
+  resize: vertical;
+  overflow: auto;
+  min-height: 100px;
+  color: $black;
+  padding: 5px;
+  font-family: "Gilroy";
+  font-size: 14px;
+  margin-left: 10px;
+}
+
+.textarea-field:focus {
+  outline: none;
+}
+
+textarea::-webkit-textarea-placeholder,
+textarea::-webkit-textarea-placeholder {
+  color: $input-placeholder;
+}
+
+textarea:-moz-placeholder,
+textarea:-moz-placeholder {
+  color: $input-placeholder;
+}
+
+.error-field {
+  border-color: $red;
+}
+
+.textarea-first-container {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+}
+
+.textarea-label {
+  font-size: 15px;
+  font-family: "Gilroy-Bold";
+  margin-bottom: 4px;
+}

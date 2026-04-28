@@ -1,0 +1,186 @@
+@use "../../theme/fonts.scss" as *;
+@use "../../theme/variables" as *;
+
+.tree-container {
+  width: 100%;
+  padding: 12px;
+  height: 68vh;
+  overflow-y: auto;
+  overflow-x: hidden;
+}
+
+.tree-title {
+  font-size: 18px;
+  font-weight: 600;
+  margin-bottom: 8px;
+}
+
+.tree-root {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.tree-node {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding: 4px 6px;
+  border-radius: 4px;
+  user-select: none;
+}
+
+.tree-chevron {
+  display: inline-block;
+  height: 20px;
+  width: 20px;
+  transition: transform 0.2s ease;
+}
+
+.tree-chevron.open {
+  transform: rotate(90deg);
+}
+
+.tree-leaf {
+  font-size: 10px;
+  opacity: 0.6;
+}
+
+.tree-label {
+  font-size: 14px;
+}
+
+.tree-children {
+  list-style: none;
+  margin: 4px 0 0 0;
+  padding-left: 0;
+  display: none;
+}
+
+.tree-children.open {
+  display: block;
+}
+
+.tree-tip {
+  margin-top: 8px;
+  font-size: 12px;
+  color: #666;
+}
+
+.tree-tip kbd {
+  background: #f0f0f0;
+  border: 1px solid #ccc;
+  border-radius: 3px;
+  padding: 0 3px;
+  font-size: 11px;
+}
+
+.table-columns {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+}
+
+.primary-key {
+  width: 15px;
+  height: 15px;
+}
+
+.foreign-key {
+  width: 15px;
+  height: 15px;
+}
+
+.children {
+  font-family: "Gilroy-Bold";
+  color: #351c75;
+  font-size: 16px;
+}
+
+.column {
+  font-family: "Gilroy";
+  color: #444444;
+  font-size: 14px;
+}
+
+.drop-tree-zone {
+  margin-top: 20px;
+  align-self: center;
+  margin: 20px auto;
+  max-width: 90%;
+}
+
+.drop-tree-zone {
+  height: 65vh;
+  background-color: rgba(0, 123, 255, 0.1);
+  border: 2px dashed #007bff;
+  border-radius: 10px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: #007bff;
+  font-size: 1.5rem;
+  font-weight: 500;
+  transition: all 0.3s ease-in-out;
+}
+
+.rename-table-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.source-title-rename {
+  font-family: "Gilroy-Bold";
+  font-size: 18px;
+}
+
+.rename-table-name {
+  color: $secondary-color;
+}
+
+.label-title {
+  font-family: "Gilroy";
+  font-size: 16px;
+}
+
+.button-rename-container {
+  display: flex;
+  justify-content: flex-end;
+  margin-top: 10px;
+}
+
+.button-rename {
+  margin: inherit;
+}
+
+.column-title {
+  font-family: "Gilroy-Bold";
+  font-size: 16px;
+  text-decoration: underline;
+}
+
+.column-keys {
+  font-family: "Gilroy";
+  font-size: 14px;
+  color: $secondary-color;
+}
+
+.popup-columns-container {
+  display: flex;
+  gap: 10px;
+  margin-top: 15px;
+}
+
+.close-icon-red {
+  width: 15px;
+  height: 15px;
+  margin-top: -5px;
+  cursor: pointer;
+}
+
+.destination-dropped-table {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}

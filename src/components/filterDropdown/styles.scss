@@ -1,0 +1,42 @@
+@use "../../theme/fonts.scss" as *;
+@use "../../theme/variables" as *;
+
+.filter-button {
+  display: flex;
+  width: 130px;
+  align-items: center;
+  justify-content: space-between;
+  padding: 5px 10px 5px 10px;
+  background-color: transparent;
+  border: 2px solid $primary-color;
+  border-radius: 5px;
+  height: 40px;
+}
+
+.filter-text {
+  font-size: 16px;
+  font-family: "Gilroy-Bold";
+  color: $primary-color;
+}
+.filter-image {
+  width: 20px;
+  height: 20px;
+}
+
+.popover-filter-content {
+  width: 130px;
+  z-index: 999;
+}
+
+.popover-content-item {
+  display: flex;
+  align-items: center;
+  padding: 5px 10px 5px 10px !important;
+  width: 100%;
+  justify-content: space-between;
+}
+
+.popover-title {
+  text-transform: capitalize;
+  font-size: 14px;
+}

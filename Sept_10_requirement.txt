@@ -1,0 +1,51 @@
+New Requirement:
+
+SQL to SQL
+
+
+Left side -> Table ka Tree View Column
+
+
+- [ ] User
+    - [ ] Address
+    - [ ] Id -> key icon for primary
+    - [ ] Name
+    - [ ] profileId -> key icon -> orange -> foreign key
+- [ ] Profile
+    - [ ] Id -> primary
+    - [ ] Mobile
+    - [ ] Email
+
+Right Hand side
+
+Phase 1:
+
+Requirement:
+————————
+
+    - [ ] Source and destination will have tree view. - 4hrs
+    - [ ] Source and destination will default pull the schemas. - 2hrs
+    - [ ] Source tables should able to drag and drop - 3hrs
+    - [ ] If the table dropped in destination which has same table name and same schema then just map it and highlight the table with tooltip. - 1.5hrs
+    - [ ] If the table dropped in destination which does not have same table name and same schema then show a confirmation popup whether to drop or not - 1hr
+    - [ ] If user selects no -> then no action need to perform - NA
+    - [ ] If user selects yes -> then show an another popup where user can rename the table name since we cannot have two tables with same name along with that user can select and deselect the columns. In which primary key is disabled. - 3hrs
+    - [ ] Global Toggle in destination for the -> For 2 <-> sync - 2hrs
+    - [ ] DB2 new datasource source. (Pull schema and foreign key mappings.) - 5hrs - DONE.
+    - [ ] UI should change if both source and destination has sql to sql. - 8hrs
+    - [ ] New UI will have expander TABLE view for SQL to SQL. - 3hrs
+    - [ ] New JSON for Source and Destination - 3hrs
+
+Timeline: 16th September 2025:
+—————————————————
+
+—————
+Budget: 75,000
+—————
+
+
+Dada bhai:
+—————
+
+    1. Servers
+    2. JSON for SQL to SQL

@@ -1,0 +1,56 @@
+@use "../../theme/fonts.scss" as *;
+@use "../../theme/variables" as *;
+
+.help-support-view-title {
+  font-size: 24px;
+  font-family: "Gilroy-Bold";
+}
+
+.back-arrow {
+  width: 30px;
+  height: 30px;
+  cursor: pointer;
+}
+
+.help-support-view-container {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 30px;
+}
+
+.help-support-questions-container {
+  background-color: $white;
+  border-radius: 10px;
+  cursor: pointer;
+  margin-bottom: 15px;
+  border: 1px solid rgb(200, 199, 199);
+}
+
+.help-support-question {
+  font-size: 16px;
+  padding: 20px;
+  font-family: "Gilroy-Bold";
+}
+
+.help-support-answer {
+  font-size: 14px;
+  padding: 20px;
+  padding-top: 0px;
+}
+
+.help-support-questions-list {
+  margin-bottom: 50px;
+}
+
+.help-icon {
+  width: 20px;
+  height: 20px;
+}
+
+.question-container {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-right: 20px;
+}

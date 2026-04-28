@@ -1,0 +1,20 @@
+@use "../../theme/fonts.scss" as *;
+@use "../../theme/variables" as *;
+
+.notification-list-container {
+  margin-top: 20px;
+}
+
+.notification-icon {
+  width: 20px;
+  height: 20px;
+}
+
+.notification-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  cursor: pointer;
+  padding-top: 10px;
+  padding-bottom: 10px;
+}

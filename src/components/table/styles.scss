@@ -1,0 +1,48 @@
+@use "../../theme/variables" as *;
+@use "../../theme/fonts.scss" as *;
+
+.blync-table {
+  width: 100% !important;
+  margin-top: 20px;
+  min-width: 100%;
+  background-color: $white;
+  border-collapse: collapse !important;
+  border-spacing: 0 !important;
+}
+
+.blync-table tr > td:first-child {
+  padding-left: 20px !important;
+}
+
+.blync-table tr > td {
+  padding-top: 20px;
+  padding-bottom: 20px;
+}
+
+.blync-table tr {
+  text-align: center;
+  text-align: -webkit-center;
+}
+
+.blync-table tr {
+  border-bottom: 1px solid $primary-color-opacity !important; /* Bottom border for all rows */
+}
+
+.blync-table tr:last-child {
+  border-bottom: none !important; /* Remove bottom border for the last row */
+}
+
+.table-row {
+  background-color: rgba(255, 219, 67, 0.1);
+}
+
+.header-item {
+  padding: 20px;
+  padding-left: 10px;
+  padding-right: 10px;
+  font-family: "Gilroy-Bold";
+}
+
+.header-item-checkbox {
+  padding-left: 20px !important;
+}

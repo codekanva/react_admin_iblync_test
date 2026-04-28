@@ -1,0 +1,31 @@
+@use "../../theme/variables" as *;
+@use "../../theme/fonts.scss" as *;
+.select-container {
+  position: relative;
+}
+
+.select-component {
+  outline: none !important;
+}
+
+.dropdown-label {
+  font-size: 15px;
+  font-family: "Gilroy-Bold";
+  margin-bottom: 4px;
+}
+
+.error-select {
+  border-width: 1px solid $red;
+}
+
+.disabled-select-field {
+  cursor: not-allowed;
+}
+
+.datasource-image-dropdown {
+  width: 16%;
+  height: auto;
+  max-height: 50px;
+  object-fit: contain;
+  aspect-ratio: 13 / 5;
+}

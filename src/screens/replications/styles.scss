@@ -1,0 +1,99 @@
+@use "../../theme/fonts.scss" as *;
+@use "../../theme/variables" as *;
+
+.header-replications-management {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.replications-management-title {
+  font-size: 24px;
+  font-family: "Gilroy-Bold";
+}
+
+.header-replications-right-container {
+  display: flex;
+  align-items: center;
+  justify-content: end;
+  gap: 10px;
+}
+
+.replications-action-button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  margin-top: 10px;
+}
+
+.replications-edit {
+  color: $edit;
+  font-size: 16px;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.replications-delete {
+  color: $delete;
+  font-size: 16px;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.replications-pipe {
+  color: $divider;
+  font-size: 20px;
+  font-weight: 600;
+}
+
+.replications-image {
+  width: 100%;
+  height: auto;
+  max-height: 50px;
+  object-fit: contain;
+  aspect-ratio: 13 / 5;
+}
+
+.download {
+  width: 40px;
+  height: 40px;
+  cursor: pointer;
+}
+
+.tag {
+  width: 15px;
+  height: 15px;
+}
+
+.close-icon {
+  width: 15px;
+  height: 15px;
+  cursor: pointer;
+  margin-left: 5px;
+}
+
+.header-replications-container {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-right: 10px;
+}
+
+.replications-date-picker {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  border: 1.5px solid rgba(206, 212, 218, 1);
+  border-radius: 5px;
+  padding: 5px;
+  label {
+    font-size: 12px;
+    color: rgba(33, 37, 41, 1);
+    font-weight: 600;
+  }
+}
+
+.label-status {
+  text-transform: capitalize;
+}

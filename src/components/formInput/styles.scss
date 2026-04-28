@@ -1,0 +1,78 @@
+@use "../../theme/variables" as *;
+@use "../../theme/fonts.scss" as *;
+.form-field-container {
+  height: 45px;
+  border: 1.5px solid $input-border;
+  border-radius: 5px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.form-left-icon {
+  width: 20px;
+  height: 20px;
+  margin-left: 10px;
+}
+.form-field {
+  width: 100%;
+  background: transparent;
+  border: 0px;
+  color: $black;
+  font-family: "Gilroy";
+  font-size: 14px;
+  margin-left: 10px;
+}
+
+.form-field:focus {
+  outline: none;
+}
+
+input::-webkit-input-placeholder,
+textarea::-webkit-input-placeholder {
+  color: $input-placeholder;
+}
+
+input:-moz-placeholder,
+textarea:-moz-placeholder {
+  color: $input-placeholder;
+}
+
+.error-field {
+  border-color: $red;
+}
+
+.eye-form-icon {
+  width: 20px;
+  height: 20px;
+  margin-right: 10px;
+}
+
+.form-first-container {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+}
+
+.form-label {
+  font-size: 15px;
+  font-family: "Gilroy-Bold";
+  margin-bottom: 4px;
+}
+
+.form-label-checkbox {
+  font-size: 12px;
+  font-family: "Gilroy";
+  margin-bottom: 4px;
+}
+
+.disabled-field {
+  background-color: rgba(249, 249, 249, 1);
+  color: #959595;
+  cursor: not-allowed;
+}
+
+.disabled-form-field {
+  cursor: not-allowed;
+}

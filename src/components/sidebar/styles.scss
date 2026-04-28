@@ -1,0 +1,61 @@
+@use "../../theme/variables" as *;
+
+.side-bar-container {
+  height: 80vh;
+  width: 15%;
+  background-color: $white;
+  margin-bottom: 2rem;
+  padding-top: 1.5rem;
+  padding-bottom: 1.5rem;
+  border-top-right-radius: 20px;
+  border-bottom-right-radius: 20px;
+  position: relative;
+}
+
+.side-bar-list {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  padding: 1rem 0px 1rem 0px;
+}
+
+.side-bar-active {
+  background-color: $side-bar-active;
+}
+
+.sidebar-icon {
+  width: 20px;
+  height: 20px;
+  margin-left: 20px;
+}
+
+.icon {
+  width: 20px;
+  height: 20px;
+  margin-left: 20px;
+  filter: sepia(100%) saturate(300%) brightness(70%) hue-rotate(180deg);
+}
+
+.active-label {
+  letter-spacing: 0.02em;
+  color: #000000 !important;
+  font-family: "Gilroy-Bold";
+  transition: display 0.01s;
+  font-size: 16px;
+}
+
+.in-active-label {
+  transition: display 0.01s;
+  letter-spacing: 0.02em;
+  color: #8a92a6;
+  font-weight: 500;
+  font-size: 16px;
+}
+
+.logout-side-bar-list {
+  position: absolute;
+  bottom: 20px;
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}

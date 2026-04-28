@@ -1,0 +1,16 @@
+@use "../src/theme/fonts.scss" as *;
+@use "../src/theme/variables" as *;
+
+.ant-checkbox-checked .ant-checkbox-inner {
+  background-color: $primary-color !important;
+  border-color: $primary-color !important;
+}
+
+.ant-checkbox-wrapper:hover .ant-checkbox-checked .ant-checkbox-inner {
+  background-color: $primary-color !important;
+  border-color: $primary-color !important;
+}
+
+.ant-checkbox-wrapper:hover .ant-checkbox-inner {
+  border-color: $primary-color !important;
+}

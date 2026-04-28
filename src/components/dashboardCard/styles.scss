@@ -1,0 +1,54 @@
+@use "../../theme/fonts.scss" as *;
+@use "../../theme/variables" as *;
+
+.dashboard-container {
+  width: 100%;
+  background-color: $white;
+  border-radius: 25px;
+  display: flex;
+  padding-right: 10px !important;
+}
+
+.top-corner-container {
+  width: 50px;
+  height: 50px;
+  align-items: center;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  border-top-left-radius: 25px;
+  border-bottom-right-radius: 25px;
+  position: relative;
+  top: 0;
+}
+
+.dashboard-card-text-container {
+  margin-left: 20px;
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+}
+
+.dashboard-card-label {
+  font-size: 55px;
+  font-family: "Gilroy-Bold";
+}
+
+.dashboard-card-bottom-container {
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: -10px;
+  padding-bottom: 10px;
+}
+
+.dashboard-card-description {
+  color: $black;
+  font-size: 14px;
+}
+
+.dashboard-icon {
+  width: 20px;
+  height: 20px;
+}

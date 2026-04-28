@@ -1,0 +1,77 @@
+@use "../../theme/fonts.scss" as *;
+@use "../../theme/variables" as *;
+
+.profile-title {
+  font-size: 24px;
+  font-family: "Gilroy-Bold";
+}
+
+.profile-first-container {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 30px;
+  margin-top: 20px;
+}
+
+.profile-change {
+  color: $primary-color;
+  font-weight: 600;
+  font-family: "Gilroy-Bold";
+  margin-left: 10px;
+  text-decoration: underline;
+  cursor: pointer;
+}
+
+.profile-label {
+  color: rgba(74, 74, 74, 1);
+  font-size: 16px;
+}
+
+.profile-value {
+  color: $black;
+  font-size: 16px;
+  font-family: "Gilroy-Bold";
+  margin-top: 5px;
+}
+
+.profile-roles {
+  font-size: 20px;
+  font-family: "Gilroy-Bold";
+  margin-top: 30px;
+}
+
+.profile-table {
+  border: 1px solid rgba(210, 210, 210, 1);
+  margin-top: 20px;
+}
+
+.profile-permission-table {
+  border-radius: 10px;
+  overflow: hidden;
+  border: 1px solid rgba(210, 210, 210, 1);
+}
+
+.profile-permission-table th,
+.profile-permission-table td {
+  border: 1px solid rgba(210, 210, 210, 1);
+  padding: 20px;
+  text-align: center;
+  font-family: "Gilroy-Bold";
+}
+
+.profile-permission-table th,
+.profile-permission-table td {
+  border: 1px solid rgba(210, 210, 210, 1);
+  padding: 20px;
+  text-align: center;
+  font-family: "Gilroy-Bold";
+}
+
+.ant-checkbox-disabled .ant-checkbox-inner {
+  background-color: $primary-color !important;
+  border-color: $primary-color !important;
+}
+
+.ant-checkbox-disabled .ant-checkbox-inner::after {
+  border-color: white !important;
+}

@@ -1,0 +1,34 @@
+@use "../../theme/fonts.scss" as *;
+@use "../../theme/variables" as *;
+
+.otp-input-container {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  margin-top: 20px;
+}
+
+.otp-input {
+  width: 50px;
+  height: 50px;
+  text-align: center;
+  background: transparent;
+  border: 1px solid $border-input;
+  border-radius: 5px;
+  color: $white;
+  font-size: 18px;
+  font-weight: 700;
+  font-family: "Gilroy-Bold";
+}
+
+.otp-input:focus {
+  outline: none;
+}
+
+.resend-otp-text {
+  color: $white;
+  text-align: end;
+  margin-top: 15px;
+  cursor: pointer;
+}

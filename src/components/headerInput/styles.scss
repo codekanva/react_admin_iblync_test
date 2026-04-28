@@ -1,0 +1,20 @@
+@use "../../theme/variables" as *;
+@use "../../theme/fonts.scss" as *;
+
+.header-input-container {
+  margin-top: 10px;
+}
+
+.header-title {
+  font-family: "Gilroy-Bold";
+  margin-bottom: 5px;
+}
+
+.header-key {
+  border: 1.5px solid $input-border;
+  border-radius: 5px;
+}
+
+.header-key:focus {
+  outline: none;
+}

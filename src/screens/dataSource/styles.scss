@@ -1,0 +1,63 @@
+@use "../../theme/fonts.scss" as *;
+@use "../../theme/variables" as *;
+
+.header-datasource-management {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.datasource-management-title {
+  font-size: 24px;
+  font-family: "Gilroy-Bold";
+}
+
+.header-datasource-right-container {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.datasource-action-button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  margin-top: 10px;
+}
+
+.datasource-edit {
+  color: $edit;
+  font-size: 16px;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.datasource-delete {
+  color: $delete;
+  font-size: 16px;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.datasource-pipe {
+  color: $divider;
+  font-size: 20px;
+  font-weight: 600;
+}
+
+.datasource-image {
+  width: 100%;
+  height: auto;
+  max-height: 50px;
+  object-fit: contain;
+  aspect-ratio: 13 / 5;
+}
+
+.url {
+  font-family: "Gilroy-Bold";
+  font-size: 16px;
+  text-decoration: underline;
+  cursor: pointer;
+  color: #006dd0;
+}

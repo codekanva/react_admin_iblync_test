@@ -1,0 +1,63 @@
+@use "../../theme/fonts.scss" as *;
+@use "../../theme/variables" as *;
+
+.tile-container {
+  display: inline-flex;
+  border-radius: 40px;
+  padding: 2px 15px 2px 15px;
+  label {
+    font-size: 12px;
+    text-transform: capitalize;
+    font-family: "Gilroy-Bold";
+  }
+}
+
+.error-tile {
+  background-color: $red;
+}
+
+.inprogress-tile {
+  background-color: $yellow;
+  label {
+    color: $black;
+  }
+}
+
+.success-tile {
+  background-color: $green;
+  label {
+    color: $black;
+  }
+}
+
+.admin-tile {
+  border: 2px solid $primary-color;
+  background-color: $primary-color-opacity;
+  label {
+    color: $primary-color;
+  }
+}
+
+.user-tile {
+  border: 2px solid $secondary-color-two;
+  background-color: $secondary-color-two-opacity;
+  label {
+    color: $secondary-color-two;
+  }
+}
+
+.destination-tile {
+  border: 2px solid $yellow-two;
+  background-color: $yellow-two-opacity;
+  label {
+    color: $yellow-two;
+  }
+}
+
+.source-tile {
+  border: 2px solid $switch;
+  background-color: $switch-opacity;
+  label {
+    color: $switch;
+  }
+}

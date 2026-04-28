@@ -1,0 +1,63 @@
+@use "../../theme/fonts.scss" as *;
+@use "../../theme/variables" as *;
+
+.flow-diagram {
+  font-family: "Gilroy-Bold";
+  margin-top: 20px;
+  font-size: 18px;
+  text-decoration: underline;
+}
+
+.simple-node {
+  padding: 10px 20px;
+  border: 1px solid #333;
+  border-radius: 8px;
+  background: #fff;
+  font-family: "Gilroy-Bold";
+  text-align: center;
+}
+
+.diagram-node {
+  padding: 10px;
+  border: 2px solid $primary-color;
+  border-radius: 10px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 60px;
+}
+
+.iBlync-logo {
+  height: 50px;
+  object-fit: contain;
+}
+
+@keyframes dashGreen {
+  0% {
+    stroke-dashoffset: 10;
+  }
+  100% {
+    stroke-dashoffset: 0;
+  }
+}
+
+@keyframes dashRed {
+  0% {
+    stroke-dashoffset: 10;
+  }
+  100% {
+    stroke-dashoffset: 0;
+  }
+}
+
+.count-value {
+  position: absolute;
+  top: -10px;
+  right: -10px;
+  background-color: #e2e2e2;
+  padding: 5px;
+  font-size: 10px;
+  border-radius: 50px;
+  font-family: "Gilroy-Bold";
+  color: black;
+}
